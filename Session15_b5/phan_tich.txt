@@ -1,0 +1,4 @@
+@Recontroller dùng để dựng rest api và tự động tr dữ liệu dạng json thay vì render html
+@RequestBody dùng để nhận dữ liệu từ json từ request và ánh xạ vào object java như dto
+ResponseEntity dùng trả dữ liệu về json kèm http status code phù hợp
+như 200, 201, 401 giúp api xử lý phản hồi rõ ràng và đúng chuẩn restfull
